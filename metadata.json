@@ -1,0 +1,6 @@
+{
+  "name": "TimberBolt",
+  "description": "Premium 2026 wooden screw, nut & bolt puzzle game with 100 handcrafted and procedural levels, realistic swinging plank physics, 8 wood themes, 7 screw skins, ASMR procedural wood audio, Zen, Brain Rush, Daily, Challenge, and Endless modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
